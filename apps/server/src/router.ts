@@ -1,0 +1,10 @@
+import { Router } from "express";
+import { onboarding } from "./handlers/onboarding";
+import { today } from "./handlers/today";
+import { chat } from "./handlers/chat";
+import { completeSession } from "./handlers/completeSession";
+export const router=Router();
+router.post("/api/onboarding",onboarding);
+router.get("/api/today",today);
+router.post("/api/coach/chat",chat);
+router.post("/api/session/complete",completeSession);

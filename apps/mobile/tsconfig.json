@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-native",   // 👈 add this
+    "allowJs": true,         // optional, if you mix JS/TS
+    "noEmit": true           // since Expo/Metro handles the bundling
+  },
+  "include": ["src"]
+}
